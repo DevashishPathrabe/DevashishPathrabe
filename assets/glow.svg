@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" preserveAspectRatio="none" role="presentation">
+<defs><filter id="b"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<circle cx="150" cy="30" r="40" fill="#2F74D8" filter="url(#b)" opacity="0.55"><animate attributeName="cx" values="150;270;30;150" dur="12s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0.8;0.4;0.55" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="30" r="40" fill="#FF6B5B" filter="url(#b)" opacity="0.55"><animate attributeName="cx" values="600;720;480;600" dur="12s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0.8;0.4;0.55" dur="6s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="1050" cy="30" r="40" fill="#5B9BF5" filter="url(#b)" opacity="0.55"><animate attributeName="cx" values="1050;1170;930;1050" dur="12s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0.8;0.4;0.55" dur="6s" begin="-6s" repeatCount="indefinite"/></circle>
+</svg>
