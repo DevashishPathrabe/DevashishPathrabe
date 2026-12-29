@@ -117,10 +117,9 @@
 </p>
 
 <details align="center">
-  <summary><b>See it in 3D &middot; plus my 2021 as a city skyline</b></summary>
+  <summary><b>See my year in 3D</b></summary>
   <br>
   <img src="profile-3d-contrib/calendar.svg" width="100%" alt="3D contribution calendar with a breakdown by activity and language">
-  <img src="assets/skyline-2021.webp" width="100%" alt="My 2021 contributions rendered as a rotating 3D city skyline">
 </details>
 
 <h2 align="center"><code>~/projects</code></h2>
